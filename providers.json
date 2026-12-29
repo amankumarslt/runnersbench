@@ -205,6 +205,16 @@
       "pricing_source": "https://www.blacksmith.sh/pricing"
     },
     {
+      "provider": "embody",
+      "name": "TestMu Embody",
+      "label": "embody-4vcpu-ubuntu-2404",
+      "arch": "x64",
+      "price_per_minute": 0.004,
+      "billing": {"increment_seconds": 60},
+      "enabled": true,
+      "pricing_source": "https://www.testmuai.com/support/docs/embody-runners/"
+    },
+    {
       "provider": "namespace",
       "name": "Namespace",
       "label": "nscloud-ubuntu-24.04-amd64-4x8",
@@ -530,6 +540,16 @@
       "docker_cache": "blacksmith",
       "enabled": true,
       "pricing_source": "https://www.blacksmith.sh/pricing"
+    },
+    {
+      "provider": "embody",
+      "name": "TestMu Embody",
+      "label": "embody-4vcpu-ubuntu-2404-arm",
+      "arch": "arm64",
+      "price_per_minute": 0.0025,
+      "billing": {"increment_seconds": 60},
+      "enabled": true,
+      "pricing_source": "https://www.testmuai.com/support/docs/embody-runners/"
     },
     {
       "provider": "depot",
